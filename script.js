@@ -14,12 +14,19 @@ function start(){
     //3. Add heading to page.
     document.body.appendChild(heading);
     
-    prompt("What is your name? ");
+    let userName = prompt("What is your name? ");
+    console.log(userName);
 }
 
 function addName(newName){
-    console.log("userName");
+    console.log(userName);
 
 
-    
+    let text = document.createElement("h2");
+
+    text.innerText = "";
+    text.style.color = "blue";
+
+    document.body.appendChild(text);
+
 }
